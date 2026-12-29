@@ -1,3 +1,26 @@
+# 一颗小冻 · 小冻的早餐铺
+
+**[🍳 在线试玩早餐铺](https://dominic-j.github.io/hzmdong/)**　·　[图文手册](https://github.com/Dominic-J/hzmdong/blob/gh-pages/docs/breakfast-guide.png)　·　[查看 PR #51](https://github.com/k84t5rfb6r-ux/hzmdong/pull/51)
+
+这是基于 [@k84t5rfb6r-ux 的《一颗小冻》](https://github.com/k84t5rfb6r-ux/hzmdong) 2.12.7 制作的非官方厨房扩展。**早餐铺和原版分别存档**，第一次来会看到一间新小屋。想看原来养的小冻，请回到[原版小屋](https://k84t5rfb6r-ux.github.io/hzmdong/)。
+
+## 今天给小冻做什么？
+
+- **烤番茄片**　切片再烤，出炉时还是一片片的。整颗放进去，仍能做出原来的焗番茄。
+- **番茄煎蛋三明治**　在砧板上把番茄切片，放一片吐司，把煎好的蛋拖上去，再盖一片吐司。想换馅？把刀拖过来，就能取下最上面一层。
+- **试试冰箱门上的新食材**　生菜、芝士、培根都能夹进吐司，最多夹三层。第一次尝到新搭配时，留意小冻身边的星星。
+
+<details>
+<summary>展开图文手册，看看 12 种早餐搭配和小冻的反应</summary>
+
+![小冻的早餐铺图文手册，含烘烤对比、三明治步骤、食谱、新食材和心情反馈](https://raw.githubusercontent.com/Dominic-J/hzmdong/gh-pages/docs/breakfast-guide.png)
+
+</details>
+
+> 在线试玩使用 [gh-pages 分支](https://github.com/Dominic-J/hzmdong/tree/gh-pages)。默认分支 `main` 保留原版游戏代码。下方是原作者的使用说明，其中的小屋链接通往原版。
+
+---
+
 # 一颗小冻
 
 **[🍏 打开小屋，领养一颗小冻](https://k84t5rfb6r-ux.github.io/hzmdong/)**
