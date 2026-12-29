@@ -17,7 +17,7 @@
 
 </details>
 
-> 在线试玩使用 [gh-pages 分支](https://github.com/Dominic-J/hzmdong/tree/gh-pages)。默认分支 `main` 保留原版游戏代码。下方是原作者的使用说明，其中的小屋链接通往原版。
+> 默认分支 `main` 是早餐铺稳定主线，[gh-pages 分支](https://github.com/Dominic-J/hzmdong/tree/gh-pages)用于发布在线试玩。维护和同步方式见[维护说明](docs/maintenance.md)。下方保留原作者的使用说明，其中的小屋链接通往原版。
 
 ---
 
