@@ -1,10 +1,10 @@
-# 早餐铺维护说明
+# 扩展版维护说明
 
-本仓库基于 [一颗小冻原仓库](https://github.com/k84t5rfb6r-ux/hzmdong)，当前基线是 2.12.7 的提交 `1b9a1167c42295e6a1b0e3b54181a7cff5253488`。早餐铺代码来自 PR [#51](https://github.com/k84t5rfb6r-ux/hzmdong/pull/51)，其分支独立保留供原作者审查。
+本仓库基于 [一颗小冻原仓库](https://github.com/k84t5rfb6r-ux/hzmdong)，当前基线是 2.12.8 的提交 `5e6211174ba77a3de1c9d835e83bd0c6cda4edc2`。游戏版本号跟随原版，扩展内容以各自的 DLC 名称区分。目前包含早餐铺 DLC，其代码来自 PR [#51](https://github.com/k84t5rfb6r-ux/hzmdong/pull/51)，对应分支独立保留供原作者审查。
 
 ## 分支用途
 
-- `main` 是本项目稳定主线，包含早餐铺玩法、图文手册和项目介绍。
+- `main` 是扩展版稳定主线，包含已验证的 DLC 玩法、图文手册和项目介绍。
 - `gh-pages` 是在线试玩的发布快照。只有在验证新版本后才推进到经过验证的 `main` 提交。
 - `feat/breakfast-kitchen` 对应原仓库 PR #51。遵照审查进度维护，不作为日常开发主线。
 - 新功能和上游同步分别从当前 `main` 创建短期分支，测试后再合入 `main`。

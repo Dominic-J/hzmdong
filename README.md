@@ -1,10 +1,10 @@
-# 一颗小冻 · 小冻的早餐铺
+# 一颗小冻 · DLC 扩展版
 
 **[🍳 在线试玩早餐铺](https://dominic-j.github.io/hzmdong/)**　·　[图文手册](https://github.com/Dominic-J/hzmdong/blob/gh-pages/docs/breakfast-guide.png)　·　[查看 PR #51](https://github.com/k84t5rfb6r-ux/hzmdong/pull/51)
 
-这是基于 [@k84t5rfb6r-ux 的《一颗小冻》](https://github.com/k84t5rfb6r-ux/hzmdong) 2.12.7 制作的非官方厨房扩展。**早餐铺和原版分别存档**，第一次来会看到一间新小屋。想看原来养的小冻，请回到[原版小屋](https://k84t5rfb6r-ux.github.io/hzmdong/)。
+这是基于 [@k84t5rfb6r-ux 的《一颗小冻》](https://github.com/k84t5rfb6r-ux/hzmdong) 2.12.8 制作的非官方扩展版，游戏版本号跟随原版。目前包含「小冻的早餐铺」DLC，后续可以加入其他 DLC。**扩展版和原版分别存档**，第一次来会看到一间新小屋。想看原来养的小冻，请回到[原版小屋](https://k84t5rfb6r-ux.github.io/hzmdong/)。
 
-## 今天给小冻做什么？
+## DLC · 小冻的早餐铺
 
 - **烤番茄片**　切片再烤，出炉时还是一片片的。整颗放进去，仍能做出原来的焗番茄。
 - **番茄煎蛋三明治**　在砧板上把番茄切片，放一片吐司，把煎好的蛋拖上去，再盖一片吐司。想换馅？把刀拖过来，就能取下最上面一层。
@@ -17,7 +17,7 @@
 
 </details>
 
-> 默认分支 `main` 是早餐铺稳定主线，[gh-pages 分支](https://github.com/Dominic-J/hzmdong/tree/gh-pages)用于发布在线试玩。维护和同步方式见[维护说明](docs/maintenance.md)。下方保留原作者的使用说明，其中的小屋链接通往原版。
+> 默认分支 `main` 是扩展版稳定主线，[gh-pages 分支](https://github.com/Dominic-J/hzmdong/tree/gh-pages)用于发布在线试玩。维护和同步方式见[维护说明](docs/maintenance.md)。下方保留原作者的使用说明，其中的小屋链接通往原版。
 
 ---
 
@@ -71,6 +71,12 @@
 拉开水槽下的抽屉，把球拖进去。后排有两个放小物件的空位，前排还能摆下两个盘子。下次想玩，再拉开抽屉把球拖出来。
 
 <img src="docs/cab.png" width="310" alt="抽屉里同时放着一颗球和两个盘子。">
+
+### 床头柜上可以摆花吗？
+
+可以！床头柜一次放一件东西。先挪开音响或台灯，再把阳台上开白花的绿花盆拖到柜面，看到绿色对勾就松手。花搬了家，照样可以把接满水的杯子拖到叶子上浇花。
+
+<img src="docs/stand.png" width="410" alt="小冻坐在书桌前，白花盆摆在小窝旁的床头柜上。">
 
 ### 给小冻寄一封信
 
